@@ -44,6 +44,7 @@ baseclass.handleAlert("Added Successfully");
     await homePage.Add_Retailers.click();
     await add_RetailersPage.add_Retailer(data.retailer_username,data.retailer_password,data.retailer_Area,data.phone,data.email,data.address)
 })
+
 test("Add Distribution",async ({page}) => {
  let homePage= new HomePage(page)
 let add_DistributorPage=new Add_DistributorPage(page)
